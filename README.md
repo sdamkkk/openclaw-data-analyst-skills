@@ -17,6 +17,7 @@ A collection of data analyst skills for [OpenClaw](https://github.com/openclaw/o
 | `build-dashboard` | Build self-contained interactive HTML dashboards | ✅ |
 | `validate-data` | QA an analysis before sharing with stakeholders | ✅ |
 | `data-context-extractor` | Generate a company-specific data analysis skill from your warehouse schema | ✅ |
+| `load-business-context` | Load a business knowledge file (data dictionary, field definitions, metric glossary) so all subsequent analysis uses correct business semantics | ✅ |
 | `sql-queries` | SQL best practices across dialects (used internally by other skills) | 🔧 |
 | `data-visualization` | Chart selection, Python viz patterns, design principles (used internally) | 🔧 |
 | `statistical-analysis` | Descriptive stats, trend analysis, outlier detection (used internally) | 🔧 |
